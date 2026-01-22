@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Army - Military Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo-icon">⚔️</div>
+                <div class="logo-text">
+                    <h1>SECRET ARMY</h1>
+                    <p>Excellence in Service</p>
+                </div>
+            </div>
+            <button id="exitBtn" class="exit-btn" style="display: none;" onclick="backToHome()">
+                ← Back Home
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Home Page -->
+            <div id="homePage" class="page active">
+                <!-- Hero Section -->
+                <section class="hero-section">
+                    <div class="hero-content">
+                        <h2>Welcome to SECRET ARMY</h2>
+                        <p>Serving with Honor, Dedication, and Excellence</p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <h4>10,000+</h4>
+                                <p>Active Personnel</p>
+                            </div>
+                            <div class="stat">
+                                <h4>50+</h4>
+                                <p>Years of Service</p>
+                            </div>
+                            <div class="stat">
+                                <h4>100%</h4>
+                                <p>Commitment</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- About Section -->
+                <section class="about-section">
+                    <h2>About SECRET ARMY</h2>
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <div class="about-icon">🎖️</div>
+                            <h3>Our Mission</h3>
+                            <p>To safeguard national security and protect our citizens with unwavering commitment, integrity, and excellence. We stand ready to defend freedom and uphold the values that make our nation strong.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-icon">🏅</div>
+                            <h3>Our Vision</h3>
+                            <p>To be a world-class military organization recognized for professional excellence, advanced capabilities, and steadfast dedication to duty. We envision a force that leads with innovation and integrity.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-icon">⚡</div>
+                            <h3>Our Values</h3>
+                            <p>Honor, Courage, Commitment. Every member embodies these core values in service to our nation. We believe in discipline, unity, and the pursuit of excellence in all endeavors.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Section -->
+                <section class="services-section">
+                    <h2>Our Services</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">📋</div>
+                            <h3>Military Forms</h3>
+                            <p>Official military documentation including discharge certificates, service records, and compliance forms.</p>
+                            <button class="btn btn-primary" onclick="showPage('formsPage')">Access Forms</button>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">👰</div>
+                            <h3>Military Spouse</h3>
+                            <p>Complete spouse-related documentation and family benefits. We honor those who stand by our warriors.</p>
+                            <button class="btn btn-primary" onclick="showPage('spousePage')">Spouse Services</button>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">🏖️</div>
+                            <h3>Leave Management</h3>
+                            <p>Apply for various military leave types with flexible options for rest and family time.</p>
+                            <button class="btn btn-primary" onclick="showPage('leavePage')">Apply Leave</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Lieutenant Message Section -->
+                <section class="message-section">
+                    <div class="message-box">
+                        <div class="message-header">
+                            <div class="badge">Lieutenant</div>
+                            <h3>Message from Leadership</h3>
+                        </div>
+                        <div class="message-content">
+                            <p>"To all personnel and families of SECRET ARMY: Your dedication and sacrifice form the backbone of our great nation. Whether you serve on the front lines or support those who do, know that your contributions are invaluable. We remain committed to providing the highest level of service and support. Together, we uphold the values of honor, courage, and commitment. Stay strong, stay vigilant, and take pride in serving with excellence."</p>
+                            <p class="message-signature">— Lieutenant Command, SECRET ARMY</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Forms Order Page -->
+            <div id="formsPage" class="page">
+                <h2>Official Military Forms</h2>
+                <div class="form-container">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" id="formFullName" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>Service Number *</label>
+                                <input type="text" id="formServiceNumber" placeholder="Your service number">
+                            </div>
+                            <div class="form-group">
+                                <label>Rank *</label>
+                                <input type="text" id="formRank" placeholder="Your rank">
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" id="formEmail" placeholder="your.email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" id="formPhone" placeholder="(555) 123-4567">
+                            </div>
+                            <div class="form-group">
+                                <label>Military Branch *</label>
+                                <select id="formBranch">
+                                    <option value="">Select Branch</option>
+                                    <option value="Army">Army</option>
+                                    <option value="Navy">Navy</option>
+                                    <option value="Air Force">Air Force</option>
+                                    <option value="Marines">Marines</option>
+                                    <option value="Coast Guard">Coast Guard</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Selection -->
+                    <div class="form-section">
+                        <h3>Select Official Form</h3>
+                        <div id="formsContainer"></div>
+                    </div>
+
+                    <!-- Price Summary -->
+                    <div id="formPriceSummary" class="price-summary" style="display: none;">
+                        <div class="summary-content">
+                            <div>
+                                <p class="summary-label">Selected Form</p>
+                                <p id="selectedFormName" class="summary-value"></p>
+                            </div>
+                            <div class="summary-right">
+                                <p class="summary-label">Amount to be Paid</p>
+                                <p id="selectedFormPrice" class="price-value"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wire Transfer Instructions -->
+                    <div class="form-section">
+                        <h3>Wire Transfer Payment Details</h3>
+                        <div class="wire-transfer-info">
+                            <p><strong>Account Number:</strong> <span id="wireAccount" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Routing Number:</strong> <span id="wireRouting" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Bank Name:</strong> <span class="wire-detail">Military Financial Services</span></p>
+                            <p><strong>Account Type:</strong> <span class="wire-detail">Operational Service Account</span></p>
+                            <p class="wire-note">⚠️ Please use the transaction reference number as the payment memo for proper processing.</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-submit" onclick="submitFormRequest()">Proceed to Payment</button>
+                </div>
+            </div>
+
+            <!-- Spouse Forms Page -->
+            <div id="spousePage" class="page">
+                <h2>Military Spouse Services</h2>
+                <div class="form-container">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Sponsor Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Service Member Full Name *</label>
+                                <input type="text" id="spouseSponsorName" placeholder="Enter service member name">
+                            </div>
+                            <div class="form-group">
+                                <label>Service Number *</label>
+                                <input type="text" id="spouseSponsorServiceNum" placeholder="Service number">
+                            </div>
+                            <div class="form-group">
+                                <label>Rank *</label>
+                                <input type="text" id="spouseSponsorRank" placeholder="Rank">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Spouse Information -->
+                    <div class="form-section">
+                        <h3>Spouse Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Spouse Full Name *</label>
+                                <input type="text" id="spouseFullName" placeholder="Enter spouse name">
+                            </div>
+                            <div class="form-group">
+                                <label>Date of Birth *</label>
+                                <input type="date" id="spouseDOB">
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" id="spouseEmail" placeholder="spouse@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" id="spousePhone" placeholder="(555) 123-4567">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Spouse Form Selection -->
+                    <div class="form-section">
+                        <h3>Select Spouse Form</h3>
+                        <div id="spouseFormsContainer"></div>
+                    </div>
+
+                    <!-- Price Summary -->
+                    <div id="spousePriceSummary" class="price-summary" style="display: none;">
+                        <div class="summary-content">
+                            <div>
+                                <p class="summary-label">Selected Form</p>
+                                <p id="selectedSpouseFormName" class="summary-value"></p>
+                            </div>
+                            <div class="summary-right">
+                                <p class="summary-label">Amount to be Paid</p>
+                                <p id="selectedSpouseFormPrice" class="price-value"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wire Transfer Instructions -->
+                    <div class="form-section">
+                        <h3>Wire Transfer Payment Details</h3>
+                        <div class="wire-transfer-info">
+                            <p><strong>Account Number:</strong> <span id="wireAccountSpouse" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Routing Number:</strong> <span id="wireRoutingSpouse" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Bank Name:</strong> <span class="wire-detail">Military Financial Services</span></p>
+                            <p><strong>Account Type:</strong> <span class="wire-detail">Operational Service Account</span></p>
+                            <p class="wire-note">⚠️ Please use the transaction reference number as the payment memo for proper processing.</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-submit" onclick="submitSpouseRequest()">Proceed to Payment</button>
+                </div>
+            </div>
+
+            <!-- Leave Order Page -->
+            <div id="leavePage" class="page">
+                <h2>Military Leave Application</h2>
+                <div class="form-container">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" id="leaveFullName" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>Service Number *</label>
+                                <input type="text" id="leaveServiceNumber" placeholder="Your service number">
+                            </div>
+                            <div class="form-group">
+                                <label>Rank *</label>
+                                <input type="text" id="leaveRank" placeholder="Your rank">
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" id="leaveEmail" placeholder="your.email@example.com">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leave Type Selection -->
+                    <div class="form-section">
+                        <h3>Select Leave Type</h3>
+                        <div id="leaveTypesContainer"></div>
+                    </div>
+
+                    <!-- Leave Duration -->
+                    <div id="leaveDurationSection" class="form-section" style="display: none;">
+                        <label id="durationLabel">Number of Days Required *</label>
+                        <input type="number" id="leaveDays" min="1" placeholder="Enter number of days">
+                    </div>
+
+                    <!-- Price Summary for Leave -->
+                    <div id="leavePriceSummary" class="price-summary" style="display: none;">
+                        <div class="summary-content">
+                            <div>
+                                <p class="summary-label">Leave Type & Duration</p>
+                                <p id="selectedLeaveName" class="summary-value"></p>
+                                <p id="selectedLeaveDays" class="summary-value-small"></p>
+                            </div>
+                            <div class="summary-right">
+                                <p class="summary-label">Amount to be Paid</p>
+                                <p id="selectedLeavePrice" class="price-value"></p>
+                                <p id="pricePerDay" class="summary-value-small"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wire Transfer Instructions -->
+                    <div class="form-section">
+                        <h3>Wire Transfer Payment Details</h3>
+                        <div class="wire-transfer-info">
+                            <p><strong>Account Number:</strong> <span id="wireAccountLeave" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Routing Number:</strong> <span id="wireRoutingLeave" class="wire-detail">Will be provided upon request</span></p>
+                            <p><strong>Bank Name:</strong> <span class="wire-detail">Military Financial Services</span></p>
+                            <p><strong>Account Type:</strong> <span class="wire-detail">Operational Service Account</span></p>
+                            <p class="wire-note">⚠️ Please use the transaction reference number as the payment memo for proper processing.</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-submit" onclick="submitLeaveRequest()">Proceed to Payment</button>
+                </div>
+            </div>
+
+            <!-- Success Page -->
+            <div id="successPage" class="page">
+                <div class="success-container">
+                    <div class="success-icon">✓</div>
+                    <h2>Payment Instructions Sent!</h2>
+                    <p>Your request has been submitted. Wire transfer details have been sent to your email.</p>
+                    
+                    <div class="success-details">
+                        <p><span class="detail-label">Name:</span> <span id="successName"></span></p>
+                        <p><span class="detail-label">Email:</span> <span id="successEmail"></span></p>
+                        <p><span class="detail-label">Service Number:</span> <span id="successServiceNumber"></span></p>
+                        <p><span class="detail-label">Document/Leave:</span> <span id="successItem"></span></p>
+                        <p><span class="detail-label">Amount Due:</span> <span id="successAmount"></span></p>
+                        <p><span class="detail-label">Reference ID:</span> <span id="successReference"></span></p>
+                    </div>
+
+                    <div class="wire-instructions">
+                        <h4>Wire Transfer Instructions</h4>
+                        <p>Bank details and payment instructions have been sent to your registered email address. Please use the reference ID above as the payment memo for proper processing.</p>
+                        <p><strong>Processing Timeline:</strong> Once wire transfer is received and verified, processing typically takes 2-3 business days.</p>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="backToHome()">Return to Home</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Spouse Congratulations Popup -->
+    <div id="spousePopup" class="modal">
+        <div class="modal-content popup-content">
+            <span class="modal-close" onclick="closeSpousePopup()">&times;</span>
+            <div class="popup-icon">🎊</div>
+            <h2>Honoring Military Spouses</h2>
+            <p class="popup-title">A Message of Appreciation</p>
+            <p class="popup-message">"To the brave spouses of SECRET ARMY: Your unwavering support, sacrifice, and dedication are the cornerstone of our military families. While your loved ones serve our nation with honor, you stand strong on the home front, providing love, stability, and courage. Your contributions are immeasurable, and we deeply honor your commitment to our mission. Thank you for being part of our SECRET ARMY family. Your strength inspires us all."</p>
+            <p class="popup-signature">— SECRET ARMY Leadership</p>
+            <button class="btn btn-primary" onclick="closeSpousePopup()">Close</button>
+        </div>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chatBox" class="chat-box">
+        <div class="chat-header">
+            <h4>Support Chat</h4>
+            <button class="chat-close" onclick="toggleChat()">−</button>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="chat-message bot-message">
+                <p>Hello! 👋 Welcome to SECRET ARMY. How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChatInput(event)">
+            <button class="chat-send" onclick="sendChatMessage()">Send</button>
+        </div>
+        <div class="chat-footer">
+            <button class="chat-email-btn" onclick="openEmailModal()">📧 Send Message</button>
+        </div>
+    </div>
+
+    <!-- Chat Toggle Button -->
+    <button id="chatToggle" class="chat-toggle" onclick="toggleChat()">
+        💬 Support
+    </button>
+
+    <!-- Modal for Email Submission -->
+    <div id="emailModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeEmailModal()">&times;</span>
+            <h2>Send Message to Support</h2>
+            <p>We'll respond to your message via email as soon as possible.</p>
+            
+            <div class="modal-form">
+                <div class="form-group">
+                    <label>Your Email *</label>
+                    <input type="email" id="visitorEmail" placeholder="your.email@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="visitorName" placeholder="John Smith" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Service Number (Optional)</label>
+                    <input type="text" id="visitorServiceNum" placeholder="Your service number">
+                </div>
+                
+                <div class="form-group">
+                    <label>Your Message *</label>
+                    <textarea id="visitorMessage" placeholder="Please describe your inquiry..." rows="5" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Subject *</label>
+                    <select id="visitorSubject" required>
+                        <option value="">Select Subject</option>
+                        <option value="Forms Inquiry">Forms Inquiry</option>
+                        <option value="Spouse Forms Inquiry">Spouse Forms Inquiry</option>
+                        <option value="Leave Application Help">Leave Application Help</option>
+                        <option value="Payment Questions">Payment Questions</option>
+                        <option value="Processing Status">Processing Status</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Technical Support">Technical Support</option>
+                    </select>
+                </div>
+                
+                <button class="btn btn-submit" onclick="submitEmailMessage()">Send Message</button>
+                <p class="modal-note">✓ Your message will be sent to our support team for response</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 SECRET ARMY | Excellence in Service | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
